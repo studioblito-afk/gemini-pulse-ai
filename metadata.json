@@ -1,0 +1,8 @@
+
+{
+  "name": "Gemini Pulse AI",
+  "description": "Uma aplicação React de alta performance utilizando Gemini 3 Flash para interações inteligentes multimodais. Analise arquivos, converse com a IA e experimente geração de conteúdo contínua.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
